@@ -1,0 +1,20 @@
+/lifelog
+  main.py
+  README.md
+  .gitignore
+  PROJECT_TREE.txt
+  /lifelog
+    __init__.py
+    config.py
+    utils.py
+    validators.py
+    backup.py
+    storage.py
+    analytics.py
+    reporting.py
+    sample_data.py
+    ui.py
+  /data
+    lifelog.csv        (실행 시 자동 생성)
+    trash.csv          (실행 시 자동 생성)
+    /backups           (덮어쓰기 시 자동 생성)
